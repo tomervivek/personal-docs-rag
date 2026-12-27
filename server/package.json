@@ -1,0 +1,16 @@
+{
+  "name": "personal-docs-rag-server",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "mongoose": "^9.13.6",
+    "multer": "^2.0.2",
+    "pdf-parse": "^1.1.1"
+  }
+}
